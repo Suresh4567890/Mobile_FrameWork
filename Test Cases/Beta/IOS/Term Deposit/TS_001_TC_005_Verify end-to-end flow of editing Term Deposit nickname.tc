@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_005_Verify end-to-end flow of editing Term Deposit nickname</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b62910c3-957b-4e97-b347-8d9a9ff1e364</testCaseGuid>
+</TestCaseEntity>

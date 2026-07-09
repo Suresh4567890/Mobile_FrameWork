@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_001_View Newly created Savings Account_iOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3907f41c-f53b-4764-8fa5-81c46ee3436f</testCaseGuid>
+</TestCaseEntity>

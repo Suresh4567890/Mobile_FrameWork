@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_008_TC_001_CommunicationChannel</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1353cd5-1328-4be6-bc3e-8cbb18d7f9dd</testCaseGuid>
+</TestCaseEntity>

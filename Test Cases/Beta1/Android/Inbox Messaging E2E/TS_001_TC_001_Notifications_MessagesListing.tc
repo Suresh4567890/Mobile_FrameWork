@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_001_Notifications_MessagesListing</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cffabd4b-a1a0-4ff7-8cbd-b5ea1326f4a3</testCaseGuid>
+</TestCaseEntity>

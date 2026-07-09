@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_Sigin_From_Login_Emulator</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c107bc89-3efc-48ae-8270-822175cc7c10</testCaseGuid>
+</TestCaseEntity>

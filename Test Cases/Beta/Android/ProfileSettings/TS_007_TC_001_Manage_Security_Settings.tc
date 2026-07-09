@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_007_TC_001_Manage_Security_Settings</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>84179f40-c72f-4b7a-9494-660ff6fc17b5</testCaseGuid>
+</TestCaseEntity>

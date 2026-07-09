@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_003.2_Delete International Beneficiary</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0fc8c525-bb2a-454c-97b6-8abd550f17b3</testCaseGuid>
+</TestCaseEntity>

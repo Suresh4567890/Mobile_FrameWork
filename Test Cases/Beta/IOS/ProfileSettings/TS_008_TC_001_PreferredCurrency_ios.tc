@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_008_TC_001_PreferredCurrency_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10a0ea5f-e9fa-4f4e-b443-25eaf651646b</testCaseGuid>
+</TestCaseEntity>

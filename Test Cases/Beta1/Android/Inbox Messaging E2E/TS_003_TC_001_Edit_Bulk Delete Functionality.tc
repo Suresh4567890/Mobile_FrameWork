@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_001_Edit_Bulk Delete Functionality</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4d09d379-8baa-475b-82a0-577039c0af93</testCaseGuid>
+</TestCaseEntity>

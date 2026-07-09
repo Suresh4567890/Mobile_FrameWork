@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_DashboardSwipingAccount_CancelLogout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c45f6659-3564-4c5d-8cb4-2d5e45df0493</testCaseGuid>
+</TestCaseEntity>

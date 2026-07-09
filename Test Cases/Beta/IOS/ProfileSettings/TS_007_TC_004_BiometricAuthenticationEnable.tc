@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_007_TC_004_BiometricAuthenticationEnable</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d4092ed5-919e-4dac-90ea-b9ff88ab1990</testCaseGuid>
+</TestCaseEntity>

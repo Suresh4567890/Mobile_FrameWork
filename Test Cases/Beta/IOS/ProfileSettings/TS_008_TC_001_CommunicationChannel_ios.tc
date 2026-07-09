@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_008_TC_001_CommunicationChannel_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>062a529d-ca24-4eb8-a5aa-b618d6544670</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_007_TC_003_Biometric_Passcode</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a8126111-dcef-4dd0-9967-b4f106deca7f</testCaseGuid>
+</TestCaseEntity>

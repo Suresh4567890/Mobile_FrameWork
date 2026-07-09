@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_Sigin_From_Login_BrowserStack</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>632af7a9-41ce-41ea-9850-fdc6fe0da3f7</testCaseGuid>
+</TestCaseEntity>

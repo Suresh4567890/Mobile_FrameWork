@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_001_View Newly created Savings Account</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3316f9b8-f9b8-44cb-9d5c-3d52b76c0308</testCaseGuid>
+</TestCaseEntity>

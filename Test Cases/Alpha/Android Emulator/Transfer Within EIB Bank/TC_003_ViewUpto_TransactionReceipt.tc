@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_003_ViewUpto_TransactionReceipt</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ac910f36-5f6d-4ed2-b9e4-f3effe8bfe04</testCaseGuid>
+</TestCaseEntity>

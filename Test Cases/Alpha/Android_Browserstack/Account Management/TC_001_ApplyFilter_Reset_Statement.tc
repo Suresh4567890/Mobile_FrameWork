@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_ApplyFilter_Reset_Statement</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>359383ec-1a34-4192-b883-cff36735208c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>common_SignIn_Android</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6face8b6-fbe2-424b-9cb1-fc978b538bb8</testCaseGuid>
+</TestCaseEntity>

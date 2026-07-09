@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_009_TC_001_Language settings_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>36d3ddc4-aa9f-444b-a60e-0ae14cc5f8cb</testCaseGuid>
+</TestCaseEntity>

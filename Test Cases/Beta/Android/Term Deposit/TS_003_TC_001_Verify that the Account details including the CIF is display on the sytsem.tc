@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_001_Verify that the Account details including the CIF is display on the sytsem</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7be3ef0b-914b-4c07-a37f-d1ddc991d385</testCaseGuid>
+</TestCaseEntity>

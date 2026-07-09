@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_002_TC_001_Verify the Close Term Deposit (TD) Flow</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5dd74676-28de-4c28-8771-ab84bc8deda2</testCaseGuid>
+</TestCaseEntity>

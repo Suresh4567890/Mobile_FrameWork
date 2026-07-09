@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_001_End_to_End_validation_Service_request</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>01e3f23a-f9b0-45f4-8d0d-57230b4a0844</testCaseGuid>
+</TestCaseEntity>

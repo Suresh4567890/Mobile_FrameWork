@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_005_TC_001_Validate Account Details_iOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3aacb682-b067-44b6-b71c-8a0d738b814e</testCaseGuid>
+</TestCaseEntity>

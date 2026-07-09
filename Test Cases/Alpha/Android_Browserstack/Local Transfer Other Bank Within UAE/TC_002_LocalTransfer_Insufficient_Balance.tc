@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_002_LocalTransfer_Insufficient_Balance</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6d378a58-bd30-4dbc-a4a3-cbc23ee99cba</testCaseGuid>
+</TestCaseEntity>

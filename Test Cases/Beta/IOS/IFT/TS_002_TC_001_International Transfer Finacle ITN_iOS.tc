@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_002_TC_001_International Transfer Finacle ITN_iOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f6acef3a-30df-4082-ad29-c1435ab3a410</testCaseGuid>
+</TestCaseEntity>

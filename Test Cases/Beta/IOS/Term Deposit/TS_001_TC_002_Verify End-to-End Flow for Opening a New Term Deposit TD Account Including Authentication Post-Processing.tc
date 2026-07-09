@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_002_Verify End-to-End Flow for Opening a New Term Deposit TD Account Including Authentication Post-Processing</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c13ad74e-4e4d-4e85-9759-f40e57a79984</testCaseGuid>
+</TestCaseEntity>

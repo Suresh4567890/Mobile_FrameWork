@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_005_Validation_Emirates_ID_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c98e184e-30c3-4fda-b701-39810c2ae0fa</testCaseGuid>
+</TestCaseEntity>

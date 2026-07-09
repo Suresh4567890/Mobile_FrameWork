@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_004_validate listing and sorting</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>91328279-c5a1-4f4b-974a-74d09ccdcd94</testCaseGuid>
+</TestCaseEntity>

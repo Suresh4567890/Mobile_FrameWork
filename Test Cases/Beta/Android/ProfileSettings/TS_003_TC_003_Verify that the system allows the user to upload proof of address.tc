@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_003_Verify that the system allows the user to upload proof of address</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dffc9158-adc2-47d0-af70-8ca5f0b4f75c</testCaseGuid>
+</TestCaseEntity>

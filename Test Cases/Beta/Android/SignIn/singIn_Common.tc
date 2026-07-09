@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>singIn_Common</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bd9bd5ae-e132-4868-a599-6a62aafb87ec</testCaseGuid>
+</TestCaseEntity>

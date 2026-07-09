@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_006_Verify end to end flow of TD maturity closure renewal, and transaction validation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f0a26904-1cbb-4497-9d05-5f4b27355f56</testCaseGuid>
+</TestCaseEntity>

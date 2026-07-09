@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_009_TC_001_Validation_app_settings_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d907b968-7e3f-4aa6-b701-b9c51c538f57</testCaseGuid>
+</TestCaseEntity>

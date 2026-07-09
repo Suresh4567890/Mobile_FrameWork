@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_001_Notifications_MessagesListing_IOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a634273c-55d3-42b0-a57f-5372b35b8168</testCaseGuid>
+</TestCaseEntity>

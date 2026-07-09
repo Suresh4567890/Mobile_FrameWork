@@ -1,0 +1,15 @@
+{
+    "platformName": "iOS",
+    "deviceName": "iPhone 15",
+    "platformVersion": "17.3",
+    "automationName": "XCUITest",
+    "app": "bs://bfa0bf354eba8521fa0f1c3afae0a114359a533c",
+    "browserstack.networkLogs": true,
+    "browserstack.local": true,
+    "browserstack.interactiveDebugging": true,
+    "browserstack.enableBiometric": true
+}
+
+
+
+

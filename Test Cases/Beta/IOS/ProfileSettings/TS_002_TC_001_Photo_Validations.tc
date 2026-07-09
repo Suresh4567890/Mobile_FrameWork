@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_002_TC_001_Photo_Validations</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3db9cb0b-28e3-4dcb-8d0d-16a8b093317e</testCaseGuid>
+</TestCaseEntity>

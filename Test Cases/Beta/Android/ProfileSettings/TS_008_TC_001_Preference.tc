@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_008_TC_001_Preference</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c561174c-722e-4b34-8740-b9821ab7cfc8</testCaseGuid>
+</TestCaseEntity>

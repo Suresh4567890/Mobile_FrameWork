@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_003_Local Transfer_WithoutNotes</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5c0ef7c-7d1c-4191-a68b-af3d1397b763</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_007_TC_002_Security_Setting_Validations</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>11ff253f-26c1-4639-a4ad-84395845a5df</testCaseGuid>
+</TestCaseEntity>

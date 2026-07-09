@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Common_SignIn Parallel_IOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d27383d0-d520-4b56-a8a3-38cdb6d2111e</testCaseGuid>
+</TestCaseEntity>

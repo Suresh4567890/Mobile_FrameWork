@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_002_AccountToAccount_Insufficient_Balance</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>51f9dabf-bae6-41f8-9966-b7553ffb34da</testCaseGuid>
+</TestCaseEntity>

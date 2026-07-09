@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_005_TC_001_Validate Account Details_Finacle</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1710d842-e8cb-4e62-8833-5150ee0590c5</testCaseGuid>
+</TestCaseEntity>

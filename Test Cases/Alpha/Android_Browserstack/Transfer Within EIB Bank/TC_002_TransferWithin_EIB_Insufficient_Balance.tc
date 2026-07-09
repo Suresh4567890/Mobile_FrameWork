@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_002_TransferWithin_EIB_Insufficient_Balance</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f0852719-8af8-4134-a299-233c3f5420ca</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_006_TC_001_Validate_ContacUs_FAQ</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>17f2bc40-3c07-4c73-99c7-50da75f9d413</testCaseGuid>
+</TestCaseEntity>

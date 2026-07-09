@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_001_Edit_Bulk Delete Functionality_IOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c5128d16-714a-4119-8421-d6cccb9a6049</testCaseGuid>
+</TestCaseEntity>

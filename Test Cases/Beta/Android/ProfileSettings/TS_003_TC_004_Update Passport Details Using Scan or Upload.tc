@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_004_Update Passport Details Using Scan or Upload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b12e73c2-99e1-4f7e-9903-3501642f5fdb</testCaseGuid>
+</TestCaseEntity>

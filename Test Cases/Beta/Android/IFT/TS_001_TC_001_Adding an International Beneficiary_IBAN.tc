@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_001_Adding an International Beneficiary_IBAN</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ebebbd7-72f1-4ad1-af76-1d8df2561338</testCaseGuid>
+</TestCaseEntity>

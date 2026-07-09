@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_002_Showing_Error_IfExisting_Beneficiary</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d66e7e2a-a7dc-471c-96bf-1281f106c664</testCaseGuid>
+</TestCaseEntity>

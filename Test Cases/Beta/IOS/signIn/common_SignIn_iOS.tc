@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>common_SignIn_iOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fa7f0b8b-7b1e-4b06-aa4c-4a485daaa34f</testCaseGuid>
+</TestCaseEntity>

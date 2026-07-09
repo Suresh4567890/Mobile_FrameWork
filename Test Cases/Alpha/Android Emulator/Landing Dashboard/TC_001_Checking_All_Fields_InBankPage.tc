@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_Checking_All_Fields_InBankPage</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d6c75fc-98cd-4c1a-a111-9ca2f5f2e58e</testCaseGuid>
+</TestCaseEntity>

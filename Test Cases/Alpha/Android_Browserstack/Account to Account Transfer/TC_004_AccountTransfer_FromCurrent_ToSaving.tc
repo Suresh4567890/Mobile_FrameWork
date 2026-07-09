@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_004_AccountTransfer_FromCurrent_ToSaving</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>93fc5ddf-3a26-41a6-9917-a5ea7cc78973</testCaseGuid>
+</TestCaseEntity>

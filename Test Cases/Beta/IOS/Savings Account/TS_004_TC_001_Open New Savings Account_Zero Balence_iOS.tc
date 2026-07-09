@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_004_TC_001_Open New Savings Account_Zero Balence_iOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>927cff8c-78e3-4c9e-9637-43ccaf4187ae</testCaseGuid>
+</TestCaseEntity>

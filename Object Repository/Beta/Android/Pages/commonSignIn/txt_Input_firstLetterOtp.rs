@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MobileElementEntity>
+   <description></description>
+   <name>txt_Input_firstLetterOtp</name>
+   <tag></tag>
+   <elementGuidId>672e5941-6f61-485f-b0c2-4e30b749c210</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <locator>//android.widget.EditText[@resource-id=&quot;send_money_transactions_empty_state_login_mail_mpincontainer_text_input_009_0&quot;]</locator>
+   <locatorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//android.widget.EditText[@resource-id=&quot;send_money_transactions_empty_state_login_mail_mpincontainer_text_input_009_0&quot;]</value>
+      </entry>
+      <entry>
+         <key>NAME</key>
+         <value>send_money_transactions_empty_state_login_mail_mpincontainer_text_input_009_0</value>
+      </entry>
+   </locatorCollection>
+   <locatorStrategy>XPATH</locatorStrategy>
+</MobileElementEntity>

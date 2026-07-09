@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_008_TC_001_DailyTransactionLimit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bbcf4d0e-e2d9-48e5-ad74-7098f8bf4c72</testCaseGuid>
+</TestCaseEntity>

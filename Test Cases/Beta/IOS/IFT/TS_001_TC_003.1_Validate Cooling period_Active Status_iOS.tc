@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_003.1_Validate Cooling period_Active Status_iOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8ea0d30a-8350-4bd7-b698-b255bd06db2b</testCaseGuid>
+</TestCaseEntity>

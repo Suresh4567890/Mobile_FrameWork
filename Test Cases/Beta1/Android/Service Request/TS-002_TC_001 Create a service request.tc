@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS-002_TC_001 Create a service request</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>52adce1d-bb43-40e6-85f9-a8fceb7bf791</testCaseGuid>
+</TestCaseEntity>

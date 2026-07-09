@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_007_TC_001_Validation_Trusted_Device_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c54a01a8-f3c0-41b1-8b47-ff4b43d1e2a8</testCaseGuid>
+</TestCaseEntity>

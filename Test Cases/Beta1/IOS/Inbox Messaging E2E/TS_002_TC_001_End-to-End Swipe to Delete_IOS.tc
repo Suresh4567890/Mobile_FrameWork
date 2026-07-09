@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_002_TC_001_End-to-End Swipe to Delete_IOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>56a7f8fc-767c-4a9e-b7b6-cf1c6d0d5902</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_002_Adding International Benefi Accnt Num_IOS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5fef2edf-e663-438d-ab3b-7c32776db16f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>common_SignIn_Parallel_Android</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d0881e4e-e896-4990-95c5-4bddcd24d857</testCaseGuid>
+</TestCaseEntity>

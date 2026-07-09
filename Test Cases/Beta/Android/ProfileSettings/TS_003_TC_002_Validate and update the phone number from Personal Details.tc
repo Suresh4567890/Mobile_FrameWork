@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_002_Validate and update the phone number from Personal Details</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2fe1283c-6891-45df-ab0e-d7e07205090e</testCaseGuid>
+</TestCaseEntity>

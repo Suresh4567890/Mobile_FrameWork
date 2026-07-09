@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_003_TC_001_Validate the functionality of Email ID from Personal Details</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ca79bce9-cee4-4a1e-84e4-377de0d9b9f0</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_009_TC_001_Validation_app_settings</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b9e9fc1-02f7-4b81-8179-23f552bd0756</testCaseGuid>
+</TestCaseEntity>

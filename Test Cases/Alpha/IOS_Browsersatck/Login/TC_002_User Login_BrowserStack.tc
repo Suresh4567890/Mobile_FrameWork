@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_002_User Login_BrowserStack</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>45256eb2-470b-4969-b96a-eda9ab9c5a63</testCaseGuid>
+</TestCaseEntity>

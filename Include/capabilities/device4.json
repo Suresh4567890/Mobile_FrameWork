@@ -1,0 +1,12 @@
+{
+  "platformName": "Android",
+  "deviceName": "Samsung Galaxy S26 Ultra",
+  "platformVersion": "16.0",
+  "automationName": "UiAutomator2",
+  "app": "bs://d623aa059a133d76dadd58c408e474e5a4010408",
+
+  "browserstack.networkLogs": true,
+  "browserstack.local": true,
+  "browserstack.interactiveDebugging": true,
+  "browserstack.enableBiometric": true
+}

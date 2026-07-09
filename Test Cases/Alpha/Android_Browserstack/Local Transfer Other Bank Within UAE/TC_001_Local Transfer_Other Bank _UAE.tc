@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_Local Transfer_Other Bank _UAE</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d7d7e58f-3a3f-4819-8787-76ee754d1f78</testCaseGuid>
+</TestCaseEntity>

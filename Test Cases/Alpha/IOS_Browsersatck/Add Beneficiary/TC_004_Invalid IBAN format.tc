@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_004_Invalid IBAN format</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>29743571-0ce9-4a1f-b4c6-f4c0a4732821</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,89 @@
+[38;5;112m[Appium][0m Welcome to Appium v2.11.4
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m55449[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:55449/wd/hub
+[38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
+	http://192.168.0.75:55449/wd/hub
+	http://127.0.0.1:55449/wd/hub (only accessible from the same host)
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@3.8.0 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m6 ms - 111[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m1 ms - 111[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"desiredCapabilities":{"appium:systemPort":8278,"appium:newCommandTimeout":1800,"appium:automationName":"uiautomator2","appium:platformVersion":"14","appium:deviceId":"","appium:udid":"RZCW80RYKCR","appium:autoGrantPermissions":true,"appium:platformName":"ANDROID","appium:appActivity":".Settings","appium:deviceName":"samsung SM-M346B (Android 14)","platformName":"Android","appium:appPackage":"com.android.settings"},"capabilities":{"firstMatch":[{"appium:appActivity":".Settings","appium:appPackage":"com.android.settings","appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceId":"","appium:deviceName":"samsung SM-M346B (Android 14)","appium:newCommandTimeout":1800,"appium:platformName":"ANDROID","appium:platformVersion":"14","appium:systemPort":8278,"appium:udid":"RZCW80RYKCR","platformName":"android"}]}}[39m
+[38;5;123m[BaseDriver][0m Ignoring capability 'appium:platformName=ANDROID' and using capability 'platformName=android'
+[38;5;123m[BaseDriver][0m The capabilities ["platformName"] are standard capabilities and do not require "appium:" prefix
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'android'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\ajithkg\.appium\node_modules\appium-uiautomator2-driver
+[38;5;142m[AppiumDriver@cbe0][0m Appium v2.11.4 creating new AndroidUiautomator2Driver (v3.8.0) session
+[38;5;142m[AppiumDriver@cbe0][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;142m[AppiumDriver@cbe0][0m Appium's BaseDriver version is 9.11.4
+[38;5;142m[AppiumDriver@cbe0][0m AndroidUiautomator2Driver's BaseDriver version is 9.11.4
+[38;5;-13m[AndroidUiautomator2Driver@7357][0m The following provided capabilities were not recognized by this driver:
+[38;5;-13m[AndroidUiautomator2Driver@7357][0m   deviceId
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Session created with session id: 30a37487-ac2e-42de-ae9a-7b783ca5d2fc
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Found 2 'build-tools' folders under 'C:\Users\ajithkg\AppData\Local\Android\Sdk' (newest first):
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m     C:\Users\ajithkg\AppData\Local\Android\Sdk\build-tools\35.0.0
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m     C:\Users\ajithkg\AppData\Local\Android\Sdk\build-tools\34.0.0
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\ajithkg\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Retrieving device list
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Using device: RZCW80RYKCR
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\ajithkg\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Starting 'com.android.settings' directly on the device
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Relaxing hidden api policy
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m No app sent in, not parsing package/activity
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\ajithkg\AppData\Local\Android\Sdk\build-tools\35.0.0\aapt2.exe'
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Server packages are not going to be (re)installed
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Starting UIAutomator2 server 7.0.25
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Using UIAutomator2 server from 'C:\Users\ajithkg\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v7.0.25.apk' and test from 'C:\Users\ajithkg\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m socket hang up
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m socket hang up
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m socket hang up
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Determined the downstream protocol as 'W3C'
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Screen already unlocked, doing nothing
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Starting 'com.android.settings/.Settings and waiting for 'com.android.settings/.Settings'
+[38;5;79m[30a37487][0m[38;5;142m[AppiumDriver@cbe0][0m New AndroidUiautomator2Driver session created successfully, session 30a37487-ac2e-42de-ae9a-7b783ca5d2fc added to master session list
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[32m200[39m [90m8946 ms - 1116[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc[39m [90m{}[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc [39m[32m200[39m [90m40 ms - 326[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc[39m [90m{}[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc [39m[32m200[39m [90m22 ms - 326[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m2 ms - 111[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/timeouts [39m[32m200[39m [90m4 ms - 14[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/appium/device/system_bars[39m [90m{}[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/appium/device/system_bars [39m[32m200[39m [90m164 ms - 151[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/appium/device/activate_app[39m [90m{"bundleId":"com.EIB.com"}[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/appium/device/activate_app [39m[32m200[39m [90m240 ms - 14[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/source[39m [90m{}[39m
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Replacing sessionId 02894022-5e06-4691-b432-bf81c6719f12 with 30a37487-ac2e-42de-ae9a-7b783ca5d2fc
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/source [39m[32m200[39m [90m1501 ms - 18048[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/screenshot[39m [90m{}[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc/screenshot [39m[32m200[39m [90m570 ms - 181160[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc[39m [90m{}[39m
+[38;5;79m[30a37487][0m[38;5;142m[AppiumDriver@cbe0][0m Removing session 30a37487-ac2e-42de-ae9a-7b783ca5d2fc from our master session list
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Did not get confirmation UiAutomator2 deleteSession worked; Error was: UnknownError: An unknown server-side error occurred while processing the command. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Unable to force stop app: Error executing adbExec. Original error: 'Command 'C:\\Users\\ajithkg\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe -P 5037 -s RZCW80RYKCR shell am force-stop com.android.settings' exited with code 1'; Command output: adb.exe: device 'RZCW80RYKCR' not found
+
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:8278
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Unable to remove system port forward: Could not find a connected Android device in 20000ms
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Restoring hidden api policy to the device default configuration
+[38;5;79m[30a37487][0m[38;5;86m[HTTP][0m [37m<-- DELETE /wd/hub/session/30a37487-ac2e-42de-ae9a-7b783ca5d2fc [39m[31m500[39m [90m21264 ms - 1358[39m [90m[39m
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Shutting down because we waited 1800 seconds for a command
+[38;5;79m[30a37487][0m[38;5;142m[AppiumDriver@cbe0][0m Ending session, cause was 'New Command Timeout of 1800 seconds expired. Try customizing the timeout using the 'newCommandTimeout' desired capability'
+[38;5;79m[30a37487][0m[38;5;142m[AppiumDriver@cbe0][0m Removing session '30a37487-ac2e-42de-ae9a-7b783ca5d2fc' from our master session list
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Did not get confirmation UiAutomator2 deleteSession worked; Error was: UnknownError: An unknown server-side error occurred while processing the command. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Unable to force stop app: Error executing adbExec. Original error: 'Command 'C:\\Users\\ajithkg\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe -P 5037 -s RZCW80RYKCR shell am force-stop com.android.settings' exited with code 1'; Command output: adb.exe: device 'RZCW80RYKCR' not found
+
+[38;5;79m[30a37487][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:8278
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Unable to remove system port forward: Could not find a connected Android device in 20000ms
+[38;5;79m[30a37487][0m[38;5;-13m[AndroidUiautomator2Driver@7357][0m Restoring hidden api policy to the device default configuration

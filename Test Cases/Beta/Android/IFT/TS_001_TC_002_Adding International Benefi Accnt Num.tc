@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_002_Adding International Benefi Accnt Num</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5368dd8c-05e6-4daa-9343-84eaeb661abf</testCaseGuid>
+</TestCaseEntity>

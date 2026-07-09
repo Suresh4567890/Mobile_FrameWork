@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_001_TC_003_Validate Cooling period_Disable Status</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8b178569-1e16-47d2-a3a8-ef9f50f79984</testCaseGuid>
+</TestCaseEntity>
